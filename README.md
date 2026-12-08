@@ -1,4 +1,4 @@
-# MultiGroupPoster
+# Multigroup Poster
 
 Post to multiple Facebook groups at once: write the post, add photos or a video, publish now or on a schedule, and get the link in each group.
 

@@ -1,7 +1,7 @@
 {
   "name": "multigroupposter",
-  "displayName": "MultiGroupPoster",
-  "version": "1.0.0",
+  "displayName": "Multigroup Poster",
+  "version": "1.0.1",
   "description": "Post to multiple Facebook groups at once: write the post, add photos or a video, publish now or on a schedule, and get the link in each group.",
   "author": { "name": "Liran Blumenberg", "email": "support@multiplegroupposter.com" },
   "license": "MIT",
