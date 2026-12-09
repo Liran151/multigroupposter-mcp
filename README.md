@@ -4,7 +4,7 @@ Post to many of your own Facebook groups at once, from a chat with your AI assis
 
 MultiGroupPoster is a Chrome extension that posts to the Facebook groups you are a member of, from your own browser and your own Facebook account. This plugin connects Claude (and Cursor) to the MultiGroupPoster remote MCP server, `https://mcp.multiplegroupposter.com/mcp`, and adds a skill that tells the assistant how to use it.
 
-![MultiGroupPoster](assets/icon-512.png)
+![MultiGroupPoster](.claude-plugin/icon.png)
 
 ## What you can ask
 
