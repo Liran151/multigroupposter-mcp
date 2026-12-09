@@ -9,7 +9,7 @@ Use this when the user wants to share the same post in many of their own Faceboo
 
 ## Connect
 
-1. Add the remote MCP server `https://mcp.multiplegroupposter.com/mcp` (Streamable HTTP, OAuth 2.1) to OpenClaw under `mcp.servers` as `multigroupposter`. The Cursor plugin configures this server automatically.
+1. The Claude and Cursor plugins add the remote MCP server `https://mcp.multiplegroupposter.com/mcp` (Streamable HTTP, OAuth 2.1) for you. In OpenClaw, add it under `mcp.servers` as `multigroupposter`.
 2. Sign in when asked. To look around first, choose **Try a demo account** on the sign-in page: sample group lists, nothing is posted.
 3. Real posting needs the free Multigroup Poster Chrome extension, signed in, with Chrome open: https://multiplegroupposter.com
 

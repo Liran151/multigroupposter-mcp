@@ -1,0 +1,20 @@
+{
+  "name": "multigroupposter",
+  "displayName": "MultiGroupPoster",
+  "version": "1.0.0",
+  "description": "Post to many of your own Facebook groups at once: write the post with Claude, add photos or a video, publish now or on a schedule after your OK, and get the link in each group.",
+  "author": { "name": "MultiGroupPoster", "email": "support@multiplegroupposter.com", "url": "https://multiplegroupposter.com" },
+  "homepage": "https://multiplegroupposter.com/ai-assistant/",
+  "repository": "https://github.com/Liran151/multigroupposter-mcp",
+  "license": "MIT",
+  "keywords": ["facebook", "facebook-groups", "social-media", "marketing", "scheduling", "small-business"],
+  "icon": "./assets/icon-512.png",
+  "documentationUrl": "https://multiplegroupposter.com/ai-assistant/",
+  "supportUrl": "https://multiplegroupposter.com/contact/",
+  "privacyPolicyUrl": "https://multiplegroupposter.com/privacy/",
+  "termsOfServiceUrl": "https://multiplegroupposter.com/terms/",
+  "network": { "hosts": ["mcp.multiplegroupposter.com"] },
+  "mcpServers": {
+    "multigroupposter": { "type": "http", "url": "https://mcp.multiplegroupposter.com/mcp" }
+  }
+}
